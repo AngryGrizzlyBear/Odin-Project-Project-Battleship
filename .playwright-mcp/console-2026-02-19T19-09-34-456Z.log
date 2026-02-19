@@ -1,0 +1,30 @@
+[  115128ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://battleship/./node_modules/webpack/hot/log.js?:40
+[  115128ms] [WARNING] [HMR] Error: Aborted because ./src/factories/player.js is not accepted
+Update propagation: ./src/factories/player.js -> ./src/modules/gameController.js -> ./src/index.js
+    at applyHandler (http://localhost:8080/main.js:1130:31)
+    at http://localhost:8080/main.js:818:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:8080/main.js:817:54)
+    at http://localhost:8080/main.js:788:26
+    at waitForBlockingPromises (http://localhost:8080/main.js:742:48)
+    at http://localhost:8080/main.js:786:24 @ webpack://battleship/./node_modules/webpack/hot/log.js?:40
+[  202115ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://battleship/./node_modules/webpack/hot/log.js?:40
+[  202115ms] [WARNING] [HMR] Error: Aborted because ./src/modules/dom.js is not accepted
+Update propagation: ./src/modules/dom.js -> ./src/index.js
+    at applyHandler (http://localhost:8080/main.js:1130:31)
+    at http://localhost:8080/main.js:818:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:8080/main.js:817:54)
+    at http://localhost:8080/main.js:788:26
+    at waitForBlockingPromises (http://localhost:8080/main.js:742:48)
+    at http://localhost:8080/main.js:786:24 @ webpack://battleship/./node_modules/webpack/hot/log.js?:40
+[  213048ms] [WARNING] [HMR] Cannot apply update. Need to do a full reload! @ webpack://battleship/./node_modules/webpack/hot/log.js?:40
+[  213048ms] [WARNING] [HMR] Error: Aborted because ./src/modules/dom.js is not accepted
+Update propagation: ./src/modules/dom.js -> ./src/index.js
+    at applyHandler (http://localhost:8080/main.js:1130:31)
+    at http://localhost:8080/main.js:818:21
+    at Array.map (<anonymous>)
+    at internalApply (http://localhost:8080/main.js:817:54)
+    at http://localhost:8080/main.js:788:26
+    at waitForBlockingPromises (http://localhost:8080/main.js:742:48)
+    at http://localhost:8080/main.js:786:24 @ webpack://battleship/./node_modules/webpack/hot/log.js?:40
